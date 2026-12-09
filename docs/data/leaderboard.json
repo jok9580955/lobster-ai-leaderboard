@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09 00:19",
+  "lastUpdated": "2026-12-09 10:18",
   "arena": [
     {
       "rank": 1,
@@ -366,7 +366,7 @@
       "id": "deepseek-ai/DeepSeek-R1",
       "name": "DeepSeek-R1",
       "org": "deepseek-ai",
-      "likes": 13712,
+      "likes": 13715,
       "downloads": 1991650,
       "license": "Mit",
       "pipeline_tag": "text-generation",
@@ -383,7 +383,7 @@
       "id": "meta-llama/Llama-3.1-8B-Instruct",
       "name": "Llama-3.1-8B-Instruct",
       "org": "meta-llama",
-      "likes": 8299,
+      "likes": 8305,
       "downloads": 3594482,
       "license": "Llama3.1",
       "pipeline_tag": "text-generation",
@@ -400,7 +400,7 @@
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
       "name": "Meta-Llama-3-8B-Instruct",
       "org": "meta-llama",
-      "likes": 6893,
+      "likes": 6938,
       "downloads": 564139,
       "license": "Llama3",
       "pipeline_tag": "text-generation",
@@ -417,7 +417,7 @@
       "id": "meta-llama/Meta-Llama-3-8B",
       "name": "Meta-Llama-3-8B",
       "org": "meta-llama",
-      "likes": 6743,
+      "likes": 6744,
       "downloads": 113982,
       "license": "Llama3",
       "pipeline_tag": "text-generation",
@@ -467,7 +467,7 @@
       "id": "openai/gpt-oss-20b",
       "name": "gpt-oss-20b",
       "org": "openai",
-      "likes": 5297,
+      "likes": 5298,
       "downloads": 5573485,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -535,7 +535,7 @@
       "id": "meta-llama/Llama-2-7b",
       "name": "Llama-2-7b",
       "org": "meta-llama",
-      "likes": 4544,
+      "likes": 4545,
       "downloads": 109,
       "license": "Llama2",
       "pipeline_tag": "text-generation",
@@ -602,7 +602,7 @@
       "id": "openai-community/gpt2",
       "name": "gpt2",
       "org": "openai-community",
-      "likes": 3790,
+      "likes": 3795,
       "downloads": 31503964,
       "license": "Mit",
       "pipeline_tag": "text-generation",
@@ -686,7 +686,7 @@
       "id": "meta-llama/Llama-3.2-3B-Instruct",
       "name": "Llama-3.2-3B-Instruct",
       "org": "meta-llama",
-      "likes": 3173,
+      "likes": 3176,
       "downloads": 618578,
       "license": "Llama3.2",
       "pipeline_tag": "text-generation",
@@ -720,7 +720,7 @@
       "id": "yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF",
       "name": "gemma-4-12B-coder-fable5-composer2.5-v1-GGUF",
       "org": "yuxinlu1",
-      "likes": 3013,
+      "likes": 3014,
       "downloads": 94977,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -737,7 +737,7 @@
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
       "name": "Ternary-Bonsai-2-27B-gguf",
       "org": "prism-ml",
-      "likes": 3007,
+      "likes": 3009,
       "downloads": 1207582,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -771,7 +771,7 @@
       "id": "meta-llama/Llama-3.1-8B",
       "name": "Llama-3.1-8B",
       "org": "meta-llama",
-      "likes": 2942,
+      "likes": 2945,
       "downloads": 389439,
       "license": "Llama3.1",
       "pipeline_tag": "text-generation",
@@ -805,7 +805,7 @@
       "id": "meta-llama/Llama-3.2-1B",
       "name": "Llama-3.2-1B",
       "org": "meta-llama",
-      "likes": 2847,
+      "likes": 2848,
       "downloads": 724678,
       "license": "Llama3.2",
       "pipeline_tag": "text-generation",
@@ -819,25 +819,10 @@
       "created_at": "2024-09-18T15:03:14.000Z"
     },
     {
-      "id": "ornith-ai/Ornith-1.5-9B-GGUF",
-      "name": "Ornith-1.5-9B-GGUF",
-      "org": "ornith-ai",
-      "likes": 2730,
-      "downloads": 4861188,
-      "license": "Mit",
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "gguf",
-        "text-generation",
-        "conversational"
-      ],
-      "created_at": "2026-08-19T00:02:44.000Z"
-    },
-    {
       "id": "Amazon-FMR/Ergo",
       "name": "Ergo",
       "org": "Amazon-FMR",
-      "likes": 2679,
+      "likes": 2746,
       "downloads": 31798,
       "license": "Other",
       "pipeline_tag": "text-generation",
@@ -849,6 +834,21 @@
         "coding"
       ],
       "created_at": "2026-11-23T19:59:25.000Z"
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-9B-GGUF",
+      "name": "Ornith-1.5-9B-GGUF",
+      "org": "ornith-ai",
+      "likes": 2740,
+      "downloads": 4861188,
+      "license": "Mit",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "gguf",
+        "text-generation",
+        "conversational"
+      ],
+      "created_at": "2026-08-19T00:02:44.000Z"
     },
     {
       "id": "meta-llama/Llama-2-7b-hf",
@@ -873,7 +873,7 @@
       "id": "openai-community/gpt2",
       "name": "gpt2",
       "org": "openai-community",
-      "likes": 3790,
+      "likes": 3795,
       "downloads": 31503964,
       "license": "Mit",
       "pipeline_tag": "text-generation",
@@ -890,7 +890,7 @@
       "id": "Qwen/Qwen3-4B-Instruct-2507",
       "name": "Qwen3-4B-Instruct-2507",
       "org": "Qwen",
-      "likes": 1067,
+      "likes": 1066,
       "downloads": 17122867,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -906,7 +906,7 @@
       "id": "deepseek-ai/DeepSeek-V3.2",
       "name": "DeepSeek-V3.2",
       "org": "deepseek-ai",
-      "likes": 1524,
+      "likes": 1525,
       "downloads": 14314978,
       "license": "Mit",
       "pipeline_tag": "text-generation",
@@ -921,7 +921,7 @@
       "id": "Qwen/Qwen3-14B",
       "name": "Qwen3-14B",
       "org": "Qwen",
-      "likes": 560,
+      "likes": 562,
       "downloads": 12698943,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -937,7 +937,7 @@
       "id": "Qwen/Qwen3-0.6B",
       "name": "Qwen3-0.6B",
       "org": "Qwen",
-      "likes": 1853,
+      "likes": 1854,
       "downloads": 12150089,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -953,7 +953,7 @@
       "id": "openai/gpt-oss-20b",
       "name": "gpt-oss-20b",
       "org": "openai",
-      "likes": 5297,
+      "likes": 5298,
       "downloads": 5573485,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -987,7 +987,7 @@
       "id": "Qwen/Qwen3-8B",
       "name": "Qwen3-8B",
       "org": "Qwen",
-      "likes": 1558,
+      "likes": 1560,
       "downloads": 5331767,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -1019,7 +1019,7 @@
       "id": "ornith-ai/Ornith-1.5-9B-GGUF",
       "name": "Ornith-1.5-9B-GGUF",
       "org": "ornith-ai",
-      "likes": 2730,
+      "likes": 2740,
       "downloads": 4861188,
       "license": "Mit",
       "pipeline_tag": "text-generation",
@@ -1051,7 +1051,7 @@
       "id": "Qwen/Qwen3-32B",
       "name": "Qwen3-32B",
       "org": "Qwen",
-      "likes": 763,
+      "likes": 764,
       "downloads": 4292013,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -1067,7 +1067,7 @@
       "id": "Qwen/Qwen2.5-1.5B-Instruct",
       "name": "Qwen2.5-1.5B-Instruct",
       "org": "Qwen",
-      "likes": 907,
+      "likes": 908,
       "downloads": 3970712,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -1084,7 +1084,7 @@
       "id": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
       "name": "Ornith-1.5-35B-A3B-GGUF",
       "org": "ornith-ai",
-      "likes": 1677,
+      "likes": 1683,
       "downloads": 3810320,
       "license": "Mit",
       "pipeline_tag": "text-generation",
@@ -1099,7 +1099,7 @@
       "id": "meta-llama/Llama-3.1-8B-Instruct",
       "name": "Llama-3.1-8B-Instruct",
       "org": "meta-llama",
-      "likes": 8299,
+      "likes": 8305,
       "downloads": 3594482,
       "license": "Llama3.1",
       "pipeline_tag": "text-generation",
@@ -1116,7 +1116,7 @@
       "id": "Qwen/Qwen2.5-0.5B-Instruct",
       "name": "Qwen2.5-0.5B-Instruct",
       "org": "Qwen",
-      "likes": 774,
+      "likes": 775,
       "downloads": 3250945,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -1133,7 +1133,7 @@
       "id": "Qwen/Qwen3-4B",
       "name": "Qwen3-4B",
       "org": "Qwen",
-      "likes": 760,
+      "likes": 761,
       "downloads": 3162160,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -1200,7 +1200,7 @@
       "id": "Qwen/Qwen3-1.7B",
       "name": "Qwen3-1.7B",
       "org": "Qwen",
-      "likes": 628,
+      "likes": 629,
       "downloads": 2092148,
       "license": "Apache 2.0",
       "pipeline_tag": "text-generation",
@@ -1250,7 +1250,7 @@
       "id": "deepseek-ai/DeepSeek-R1",
       "name": "DeepSeek-R1",
       "org": "deepseek-ai",
-      "likes": 13712,
+      "likes": 13715,
       "downloads": 1991650,
       "license": "Mit",
       "pipeline_tag": "text-generation",
@@ -1335,7 +1335,7 @@
       "id": "kindlingai/glm-5.3-exlr8-k2-k3-k4",
       "name": "glm-5.3-exlr8-k2-k3-k4",
       "org": "kindlingai",
-      "likes": 29,
+      "likes": 30,
       "downloads": 1822678,
       "license": "Other",
       "pipeline_tag": "text-generation",
@@ -1369,184 +1369,184 @@
   "trending": [
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 6776,
+      "likes": 7031,
       "downloads": 155467,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "likes": 2598,
+      "likes": 2727,
       "downloads": 17046819,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Amazon-FMR/Ergo",
-      "likes": 2679,
+      "likes": 2746,
       "downloads": 31798,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "likes": 1562,
+      "likes": 1717,
       "downloads": 4287411,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "likes": 938,
+      "likes": 1071,
       "downloads": 951905,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "baidu/Unlimited-SVG",
-      "likes": 2755,
+      "likes": 2838,
       "downloads": 30993,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "thinkingmachines/Inkling-2-Mini",
-      "likes": 4073,
+      "likes": 4147,
       "downloads": 382728,
       "pipeline_tag": "image-text-to-text"
     },
     {
-      "id": "google/cellgemma-e4b",
-      "likes": 702,
-      "downloads": 18170,
-      "pipeline_tag": "text-generation"
-    },
-    {
       "id": "CohereLabs/cohere-transcribe-2.0",
-      "likes": 393,
+      "likes": 483,
       "downloads": 3334,
       "pipeline_tag": "automatic-speech-recognition"
     },
     {
       "id": "openbmb/MiniCPM5-15B-A2.5B",
-      "likes": 985,
+      "likes": 1054,
       "downloads": 22164,
       "pipeline_tag": "text-generation"
     },
     {
+      "id": "google/medgemma-2-E4B-it",
+      "likes": 500,
+      "downloads": 6873,
+      "pipeline_tag": "any-to-any"
+    },
+    {
       "id": "Vyber07/cyber-security",
-      "likes": 2769,
+      "likes": 2857,
       "downloads": 147327,
       "pipeline_tag": ""
     },
     {
       "id": "google/physical-engineerings-last-exam",
-      "likes": 491,
+      "likes": 548,
       "downloads": 890747,
       "pipeline_tag": ""
     },
     {
-      "id": "baidu/Unlimited-SVG",
-      "likes": 194,
-      "downloads": 0,
-      "pipeline_tag": ""
-    },
-    {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "likes": 340,
+      "likes": 359,
       "downloads": 0,
       "pipeline_tag": ""
     },
     {
-      "id": "google/cellgemma",
-      "likes": 158,
+      "id": "baidu/Unlimited-SVG",
+      "likes": 213,
       "downloads": 0,
       "pipeline_tag": ""
     },
     {
       "id": "nvidia/simready-assets",
-      "likes": 2041,
+      "likes": 2104,
       "downloads": 2234949,
       "pipeline_tag": ""
     },
     {
       "id": "harness-hub/UltraTerminal",
-      "likes": 267,
+      "likes": 326,
       "downloads": 16876,
       "pipeline_tag": ""
     },
     {
+      "id": "google/cellgemma",
+      "likes": 174,
+      "downloads": 0,
+      "pipeline_tag": ""
+    },
+    {
       "id": "harness-hub/harness-leaderboard",
-      "likes": 675,
+      "likes": 694,
       "downloads": 0,
       "pipeline_tag": ""
     },
     {
       "id": "commoncrawl/atlantic-cc-v1.0",
-      "likes": 173,
+      "likes": 242,
       "downloads": 22408,
       "pipeline_tag": ""
     },
     {
+      "id": "rdata92/qwen-image-21-uncensored",
+      "likes": 317,
+      "downloads": 0,
+      "pipeline_tag": ""
+    },
+    {
       "id": "MiniMaxAI/minimax-h3-image",
-      "likes": 515,
+      "likes": 532,
       "downloads": 0,
       "pipeline_tag": ""
     },
     {
       "id": "LumineResearch/Lumine2-data",
-      "likes": 245,
+      "likes": 301,
       "downloads": 34163,
       "pipeline_tag": ""
     },
     {
-      "id": "rdata92/qwen-image-21-uncensored",
-      "likes": 282,
+      "id": "rdata92/LTX-2.3-10Eros",
+      "likes": 423,
       "downloads": 0,
       "pipeline_tag": ""
     },
     {
-      "id": "rdata92/LTX-2.3-10Eros",
-      "likes": 401,
+      "id": "Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
+      "likes": 156,
       "downloads": 0,
       "pipeline_tag": ""
     },
     {
       "id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
-      "likes": 238,
+      "likes": 302,
       "downloads": 35937,
       "pipeline_tag": ""
     },
     {
-      "id": "Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
-      "likes": 129,
-      "downloads": 0,
-      "pipeline_tag": ""
-    },
-    {
-      "id": "dlouapre/looped-transformers",
-      "likes": 182,
-      "downloads": 0,
-      "pipeline_tag": ""
-    },
-    {
-      "id": "ArnieRamesh/CounterStrike-Dataset",
-      "likes": 233,
-      "downloads": 35175,
-      "pipeline_tag": ""
-    },
-    {
-      "id": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-      "likes": 244,
+      "id": "CohereLabs/cohere-transcribe-2.0",
+      "likes": 72,
       "downloads": 0,
       "pipeline_tag": ""
     },
     {
       "id": "RPGForgeAI/librivox-character-voices",
-      "likes": 164,
+      "likes": 216,
       "downloads": 3258,
       "pipeline_tag": ""
     },
     {
+      "id": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+      "likes": 266,
+      "downloads": 0,
+      "pipeline_tag": ""
+    },
+    {
+      "id": "r3nzsec/air-ds-2026-001-artex-mizan-chain",
+      "likes": 123,
+      "downloads": 13,
+      "pipeline_tag": ""
+    },
+    {
       "id": "nvidia/USDCraft-Daily-10K",
-      "likes": 161,
+      "likes": 222,
       "downloads": 121518,
       "pipeline_tag": ""
     }
   ],
-  "lastUpdatedISO": "2026-12-09T00:19:11.945849+08:00"
+  "lastUpdatedISO": "2026-12-09T10:18:22.308901+08:00"
 }
